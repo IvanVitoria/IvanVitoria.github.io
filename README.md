@@ -62,6 +62,7 @@ All published facts live in `src/data/`:
 - `appearances.ts` — verified past appearances and private/recorded entries
 - `music.ts` — the DARK & LOVELY episodes, contest sets, radio/podcast features
   and archive mixes, with YouTube and/or SoundCloud links
+- `press.ts` — press-kit gallery photos and the technical rider
 
 Pages, JSON-LD, the sitemap, `llms.txt` and the Markdown endpoints all render from
 that data. Do not duplicate facts in templates.

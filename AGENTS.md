@@ -47,6 +47,8 @@ All published facts live in `src/data/`:
 - `appearances.ts` — verified past appearances and the recorded/private entries.
 - `music.ts` — the DARK & LOVELY episodes, contest sets, radio/podcast features
   and archive mixes, with YouTube and/or SoundCloud links.
+- `press.ts` — press-kit gallery photos (`PRESS_PHOTOS`) and the technical
+  rider (`TECH_RIDER`).
 
 Pages, JSON-LD, the sitemap, `llms.txt` and `/index.md` + `/press-kit.md` render
 from those files. **Do not duplicate facts in templates.** Update the data, then
@@ -83,8 +85,8 @@ bump `SITE.updated`.
 ```
 src/
   assets/press/       source photos; Astro emits optimized WebP
-  components/         SEO, Header, Footer
-  data/               site, appearances, music
+  components/         SEO, Header, Footer, MusicLedger
+  data/               site, appearances, music, press
   layouts/            BaseLayout.astro
   lib/                schema, format, jsonld, markdown
   pages/              index.astro, press-kit/index.astro, 404.astro,
