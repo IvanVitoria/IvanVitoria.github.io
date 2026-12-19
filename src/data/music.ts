@@ -38,6 +38,20 @@ export const YOUTUBE_CHANNEL = 'https://youtube.com/@ivnv_music';
  */
 export const MUSIC: MusicEntry[] = [
   {
+    id: 'FYvbrCbHa2k',
+    title: 'Atmospheric & hypnotic techno mix 2026',
+    series: 'DARK & LOVELY Episodes',
+    episode: 16,
+    kind: 'episode',
+    published: '2026-12-18',
+    featured: true,
+    links: {
+      youtube: 'https://youtu.be/FYvbrCbHa2k',
+      soundcloud:
+        'https://soundcloud.com/ivnv_music/ivnv-presents-dark-lovely-episode-16',
+    },
+  },
+  {
     id: 'AQU4nSSr72A',
     title: 'Hypnotic, Groovy & Raw Techno (2+ Hours)',
     series: 'DARK & LOVELY Episodes',
