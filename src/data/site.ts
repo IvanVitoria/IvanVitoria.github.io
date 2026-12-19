@@ -9,7 +9,7 @@ export const SITE = {
   region: 'Catalonia',
   country: 'ES',
   locale: 'en_US',
-  updated: '2026-11-20',
+  updated: '2026-12-19',
   bpm: '138–148',
   recognition: 'Mad Cool DJ Talent 2026 — Top 50 finalist',
   genreTags: [
@@ -53,7 +53,7 @@ export const SITE = {
  * site-wide date used by `llms.txt` and the Markdown versions.
  */
 export const PAGE_UPDATED = {
-  '/': '2026-11-20',
+  '/': '2026-12-19',
   '/press-kit/': '2026-11-20',
 } as const;
 

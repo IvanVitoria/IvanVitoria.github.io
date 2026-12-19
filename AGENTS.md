@@ -69,7 +69,7 @@ bump `SITE.updated`.
   `SHOW_TOUR_DATES = false` in `src/data/site.ts`. The appearance data, JSON-LD,
   Markdown and `llms.txt` entries remain so the section can be restored by
   flipping the flag.
-- DARK & LOVELY has 15 episodes. Episodes 10 and 11 were published out of numeric
+- DARK & LOVELY has 16 episodes. Episodes 10 and 11 were published out of numeric
   order; keep the real numbers and dates.
 - Music rows keep separate YouTube and SoundCloud links; do not make the whole
   row clickable or replace the links with a generic “Watch” action. Series are
