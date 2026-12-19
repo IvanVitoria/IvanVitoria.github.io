@@ -161,6 +161,13 @@ rule, the script and this file together in the same PR.
 - No secrets, env vars, analytics, iframes or third-party scripts.
 - External links use `target="_blank"` with `rel="noopener noreferrer"` and a
   screen-reader new-tab hint.
+- `package.json` carries `"overrides": { "css-what": "^8.1.0" }`. It exists
+  because the css-what 7 advisories (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942,
+  GHSA-9j36-46c5-8qff) are fixed only in 8.1.0 while `svgo` and `css-select`
+  still pin `^7.0.0`, so Dependabot's `css-what` security-update job cannot
+  resolve and fails with `security_update_not_possible`. The build output is
+  byte-identical with the override and `npm audit` reports 0. Remove the
+  override once astro/svgo depend on css-what `^8`.
 
 ## Legacy site (removed)
 
